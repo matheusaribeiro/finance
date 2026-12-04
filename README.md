@@ -2,4 +2,4 @@
 
 Source of [matheusaribeiro.github.io/finance](https://matheusaribeiro.github.io/finance/): projects and experience on the financial side of my work (budgets, cost control, forecasts and financial reporting).
 
-Single static page (`index.html`), published with GitHub Pages. Add `resume.pdf` to this folder for the résumé links.
+Single static page (`index.html`) with images in `assets/`, published with GitHub Pages.
