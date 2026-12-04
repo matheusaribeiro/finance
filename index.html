@@ -3,281 +3,319 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Matheus Andrade Ribeiro | Projects, operations and the financial side of the work</title>
-<meta name="description" content="Project and operations professional focused on budgets, cost control, forecasts and financial reporting. Starting the CPA program in 2027.">
-<meta property="og:title" content="Matheus Andrade Ribeiro | Finance portfolio">
-<meta property="og:description" content="Budgets, cost control, forecasts and financial reporting. Month-end close and FP&A projects.">
+<title>Matheus Andrade Ribeiro · Finance Portfolio</title>
+<meta name="description" content="Project and operations professional focused on the financial side of the work: budgets, cost control, forecasts and financial reporting. Planning to start the CPA program in 2027.">
+<meta property="og:title" content="Matheus Andrade Ribeiro · Finance Portfolio">
+<meta property="og:description" content="Budgets, cost control, forecasts and financial reporting: month-end close and FP&A reporting projects.">
+<meta property="og:image" content="https://matheusaribeiro.github.io/finance/assets/multifamily.jpg">
 <meta property="og:url" content="https://matheusaribeiro.github.io/finance/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Spectral:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#F3F6F1;     /* ledger paper */
-  --sheet:#FFFFFF;
-  --ink:#1B2A24;       /* body text */
-  --green:#1F4D3A;     /* bottle-green ledger ink */
-  --rule:#CFDCD2;      /* ruled lines */
-  --muted:#56665E;
-  --tick:#B42318;      /* auditor's red tick mark */
-  --serif:"Spectral", Georgia, serif;
-  --sans:"Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --navy:#0B2545; --blue:#1F5AA6; --light:#9DC3E6; --orange:#E07A1F;
+  --ink:#1F2A37; --grey:#5B6770; --line:#E1E5EA; --bg:#F4F6F9; --white:#fff;
+  --green:#1E7B4F;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);
-  font-variant-numeric:tabular-nums}
-a{color:var(--green);text-underline-offset:3px;text-decoration-thickness:1px}
-a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:2px solid var(--tick);outline-offset:3px;border-radius:2px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:17px}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
 
-/* top bar */
-header.top{border-bottom:1px solid var(--rule)}
-header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
-.who{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--green);text-decoration:none}
-.contact{display:flex;gap:22px;list-style:none;font-size:15px;flex-wrap:wrap}
-.contact a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}
-.contact a:hover{border-bottom-color:var(--green)}
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(11,37,69,.97);backdrop-filter:blur(6px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+nav .brand{color:#fff;font-weight:700;font-size:18px;letter-spacing:.2px}
+nav .brand span{color:var(--orange)}
+nav ul{display:flex;gap:26px;list-style:none}
+nav ul a{color:#C9D6E8;font-size:15px;font-weight:500}
+nav ul a:hover{color:#fff;text-decoration:none}
 
 /* hero */
-.hero{padding:72px 0 64px}
-.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:start}
-.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(32px,4.2vw,46px);line-height:1.15;color:var(--green);letter-spacing:-.2px;max-width:17em}
-.hero .next{margin-top:22px;font-size:19px;color:var(--ink)}
-.hero .next strong{font-weight:600}
-.hero .intro{margin-top:22px;color:var(--muted);max-width:34em}
-.actions{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap}
-.btn{display:inline-block;font-weight:600;font-size:15px;padding:11px 20px;border-radius:4px;text-decoration:none}
-.btn.solid{background:var(--green);color:#fff}
-.btn.line{border:1.5px solid var(--green);color:var(--green)}
-.btn:hover{opacity:.9}
+.hero{background:var(--navy);color:#fff;padding:80px 0 72px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:var(--orange)}
+.hero .wrap{display:grid;grid-template-columns:200px 1fr;gap:56px;align-items:center}
+.avatar{width:200px;height:200px;border-radius:50%;background:linear-gradient(135deg,var(--blue),#123a6e);border:4px solid rgba(255,255,255,.15);overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.kicker{font-size:14px;font-weight:700;letter-spacing:3px;color:var(--light);text-transform:uppercase;margin-bottom:12px}
+.hero .name{font-size:22px;font-weight:700;color:#fff;margin-bottom:6px}
+.hero h1{font-size:44px;line-height:1.15;font-weight:800;margin-bottom:16px;max-width:880px}
+.hero .role{font-size:22px;color:#C9D6E8;margin-bottom:22px}
+.hero p.intro{font-size:18px;color:#DDE6F2;max-width:720px;margin-bottom:28px}
+.hero p.intro b{color:#fff}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;font-weight:600;font-size:15px}
+.btn.primary{background:var(--orange);color:#fff}
+.btn.ghost{border:2px solid rgba(255,255,255,.35);color:#fff}
+.btn:hover{text-decoration:none;opacity:.9}
 
-/* workpaper: the signature element */
-.workpaper{background:var(--sheet);border:1px solid var(--rule);border-left:3px solid var(--green);
-  padding:22px 24px 18px;box-shadow:0 1px 0 var(--rule)}
-.workpaper h2{font-family:var(--serif);font-weight:500;font-size:19px;color:var(--green);margin-bottom:2px}
-.workpaper .sub{font-size:13.5px;color:var(--muted);margin-bottom:14px}
-.workpaper table{width:100%;border-collapse:collapse;font-size:14.5px}
-.workpaper th{font-weight:600;text-align:left;color:var(--muted);font-size:13px;padding:6px 0;border-bottom:1px solid var(--ink)}
-.workpaper th.n,.workpaper td.n{text-align:right}
-.workpaper td{padding:7px 0;border-bottom:1px solid var(--rule)}
-.workpaper td.ref{color:var(--muted);width:68px}
-.workpaper tfoot td{border-bottom:none;padding-top:9px;font-weight:600}
-.workpaper tfoot tr.total td{border-top:1px solid var(--ink)}
-.workpaper tfoot tr.diff td{border-top:3px double var(--ink);color:var(--green)}
-.tickcell{display:inline-flex;align-items:center;gap:8px}
-.tick{width:22px;height:18px;overflow:visible}
-.tick path{fill:none;stroke:var(--tick);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;
-  stroke-dasharray:40;stroke-dashoffset:40;animation:draw .7s ease-out 1.1s forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-@media (prefers-reduced-motion:reduce){.tick path{animation:none;stroke-dashoffset:0}}
-.workpaper .src{margin-top:12px;font-size:13.5px;color:var(--muted)}
+/* credentials strip */
+.creds{background:var(--bg);border-bottom:1px solid var(--line)}
+.creds .wrap{display:flex;flex-wrap:wrap;gap:12px 36px;padding-top:22px;padding-bottom:22px;font-size:15px;color:var(--grey)}
+.creds b{color:var(--navy)}
+.creds a.verify{font-weight:600;color:var(--blue)}
 
-/* sections */
-section{padding:64px 0;border-top:1px solid var(--rule)}
-section > .wrap > h2{font-family:var(--serif);font-weight:500;font-size:30px;color:var(--green);line-height:1.2}
-section > .wrap > .lead{margin-top:10px;color:var(--muted);max-width:40em}
+section{padding:76px 0}
+.sec-kicker{font-size:13px;font-weight:700;letter-spacing:3px;color:var(--blue);text-transform:uppercase;margin-bottom:10px}
+h2{font-size:34px;color:var(--navy);line-height:1.2;margin-bottom:14px}
+.lead{color:var(--grey);font-size:18px;max-width:760px;margin-bottom:40px}
 
-/* about */
-.about .cols{display:grid;grid-template-columns:240px 1fr;gap:40px}
-.about p{max-width:40em}
-.about p + p{margin-top:14px}
+/* tools */
+.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.tool{border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:10px;padding:20px 22px;background:#fff}
+.tool h3{font-size:17px;color:var(--navy);margin-bottom:6px}
+.tool p{font-size:14.5px;color:var(--grey);line-height:1.5}
+.tool.ai{border-top-color:var(--orange)}
 
-/* projects: ledger rows, not cards */
-.project{display:grid;grid-template-columns:240px 1fr;gap:40px;padding:34px 0;border-bottom:1px solid var(--rule)}
-.project:first-of-type{margin-top:26px;border-top:1px solid var(--ink)}
-.project .meta{font-size:14.5px;color:var(--muted)}
-.project .meta .tools{margin-top:8px}
-.project h3{font-family:var(--serif);font-weight:500;font-size:24px;line-height:1.25;color:var(--ink);margin-bottom:8px}
-.project .what{max-width:40em}
-.figures{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:8px 34px;margin:20px 0 18px}
-.figures div{display:flex;flex-direction:column}
-.figures b{font-family:var(--serif);font-weight:500;font-size:26px;color:var(--green);line-height:1.1}
-.figures span{font-size:13.5px;color:var(--muted)}
-.project ul{padding-left:20px;max-width:42em;margin-top:12px}
-.project li{margin-bottom:6px}
-.plinks{margin-top:16px;display:flex;gap:22px;flex-wrap:wrap;font-weight:600;font-size:15px}
-.note{font-size:14.5px;color:var(--muted);font-style:italic}
+/* projects */
+#projects{background:var(--bg)}
+.project{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:32px;box-shadow:0 1px 2px rgba(11,37,69,.04)}
+.project:nth-child(even) .shot{order:2}
+.shot{background:#E9EDF2;display:flex;align-items:center;justify-content:center;padding:22px}
+.shot img{width:100%;border-radius:8px;border:1px solid var(--line);display:block}
+.body{padding:32px 34px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.tag{font-size:12.5px;font-weight:600;color:var(--blue);background:#EAF1FA;border-radius:20px;padding:4px 11px}
+.tag.ai{color:#9A4F0D;background:#FCEEDF}
+.project h3{font-size:24px;color:var(--navy);line-height:1.25;margin-bottom:16px}
+.stat{display:flex;align-items:baseline;gap:12px;margin-bottom:18px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.stat .num{font-size:38px;font-weight:800;color:var(--orange);line-height:1;white-space:nowrap}
+.stat .txt{font-size:15px;color:var(--grey);line-height:1.4}
+.pa{display:grid;grid-template-columns:104px 1fr;gap:6px 14px;font-size:15px;margin-bottom:22px}
+.pa dt{font-weight:700;color:var(--navy);font-size:13px;text-transform:uppercase;letter-spacing:1px;padding-top:2px}
+.pa dd{color:var(--ink);line-height:1.5}
+.links{display:flex;gap:10px;flex-wrap:wrap}
+.links a{font-size:14px;font-weight:600;padding:9px 15px;border-radius:7px;border:1.5px solid var(--blue);color:var(--blue)}
+.links a.main{background:var(--blue);color:#fff}
+.links a:hover{text-decoration:none;opacity:.88}
 
-/* experience */
-.ledger{margin-top:26px;width:100%;border-collapse:collapse}
-.ledger th,.ledger td{text-align:left;vertical-align:top;padding:16px 18px 16px 0;border-bottom:1px solid var(--rule)}
-.ledger thead th{font-size:13.5px;font-weight:600;color:var(--muted);border-bottom:1px solid var(--ink);padding-top:0;padding-bottom:8px}
-.ledger td.where{width:240px}
-.ledger td.where b{display:block;font-weight:600}
-.ledger td.where span{font-size:14.5px;color:var(--muted)}
+/* workpaper (month-end close visual) */
+.workpaper{width:100%;background:#fff;border:1px solid var(--line);border-radius:8px;padding:20px 20px 16px;font-variant-numeric:tabular-nums}
+.workpaper .wp-title{font-size:15px;font-weight:700;color:var(--navy)}
+.workpaper .wp-sub{font-size:12.5px;color:var(--grey);margin-bottom:12px}
+.workpaper table{width:100%;border-collapse:collapse;font-size:13.5px}
+.workpaper th{font-weight:600;text-align:left;color:var(--grey);font-size:12px;padding:5px 0;border-bottom:1.5px solid var(--navy)}
+.workpaper td{padding:6px 0;border-bottom:1px solid var(--line)}
+.workpaper .n{text-align:right}
+.workpaper td.ref{color:var(--grey);width:62px}
+.workpaper tfoot td{border-bottom:none;font-weight:700;color:var(--navy);padding-top:8px}
+.workpaper tfoot tr.total td{border-top:1.5px solid var(--navy)}
+.workpaper tfoot tr.diff td{border-top:3px double var(--navy);color:var(--green)}
+.okmark{display:inline-block;margin-left:6px;font-size:12px;font-weight:700;color:#fff;background:var(--green);border-radius:20px;padding:1px 8px;vertical-align:1px}
 
-/* credentials */
-.creds{margin-top:26px;list-style:none;border-top:1px solid var(--ink)}
-.creds li{display:grid;grid-template-columns:240px 1fr;gap:40px;padding:14px 0;border-bottom:1px solid var(--rule)}
-.creds li span{color:var(--muted)}
+/* background + experience */
+#about{background:var(--bg)}
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:start}
+.about p{margin-bottom:16px;font-size:17px}
+.facts{display:grid;gap:14px}
+.fact{background:#fff;border:1px solid var(--line);border-left:5px solid var(--blue);border-radius:10px;padding:16px 20px}
+.fact b{display:block;color:var(--navy);font-size:16px}
+.fact .when{display:block;color:var(--grey);font-size:13.5px;margin-bottom:4px}
+.fact span.what{color:var(--ink);font-size:14.5px;line-height:1.5}
 
-footer{padding:40px 0 56px;border-top:1px solid var(--rule);font-size:15px;color:var(--muted)}
-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+/* contact */
+#contact{background:var(--navy);color:#fff;text-align:center}
+#contact h2{color:#fff}
+#contact p{color:#C9D6E8;font-size:18px;margin-bottom:28px}
+#contact .btns{justify-content:center}
+footer{background:#081b33;color:#8FA3BF;font-size:13.5px;text-align:center;padding:22px 0}
 
-@media (max-width:860px){
-  .hero .wrap,.about .cols,.project,.creds li{grid-template-columns:1fr;gap:18px}
-  .hero{padding-top:48px}
-  .figures{grid-template-columns:repeat(2,auto)}
-  .ledger td.where{width:auto}
-  .ledger thead{display:none}
-  .ledger tr{display:block;border-bottom:1px solid var(--rule);padding:12px 0}
-  .ledger td{display:block;border:none;padding:2px 0}
+@media (max-width:900px){
+  nav ul{display:none}
+  .hero .wrap{grid-template-columns:1fr;gap:28px;text-align:left}
+  .avatar{width:130px;height:130px}
+  .hero h1{font-size:32px}
+  .tools{grid-template-columns:1fr 1fr}
+  .project{grid-template-columns:1fr}
+  .project:nth-child(even) .shot{order:0}
+  .about{grid-template-columns:1fr}
 }
-@media (max-width:420px){.workpaper{padding:18px 14px}.workpaper table{font-size:13px}}
+@media (max-width:560px){
+  .tools{grid-template-columns:1fr}
+  .body{padding:24px 22px}
+  .pa{grid-template-columns:1fr}
+  .shot{padding:12px}
+  .workpaper{padding:14px 12px}
+  .workpaper table{font-size:12.5px}
+}
 </style>
 </head>
 <body>
 
-<header class="top">
+<nav>
   <div class="wrap">
-    <a class="who" href="#top" id="top">Matheus Andrade Ribeiro</a>
-    <ul class="contact">
-      <li><a href="resume.pdf">Résumé (PDF)</a></li>
-      <li><a href="mailto:ribeiroamatheus@gmail.com">ribeiroamatheus@gmail.com</a></li>
-      <li><a href="https://github.com/matheusaribeiro">GitHub</a></li>
+    <a class="brand" href="#top">Matheus Andrade Ribeiro<span>.</span></a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#about">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="https://github.com/matheusaribeiro" target="_blank" rel="noopener">GitHub</a></li>
     </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="avatar"><img src="assets/photo.jpg" alt="Matheus Andrade Ribeiro"></div>
+    <div>
+      <div class="name">Matheus Andrade Ribeiro</div>
+      <div class="kicker">Projects &amp; Operations · Budgets &amp; Financial Reporting</div>
+      <h1>Project &amp; operations professional focused on the financial side of the work</h1>
+      <p class="role">Budgets, cost control, forecasts and financial reporting.</p>
+      <p class="intro">Planning to start the <b>CPA program in 2027</b>. Today I keep the books for two U.S. small businesses, support the external accountants of a family investment group and manage residential construction budgets.</p>
+      <div class="btns">
+        <a class="btn primary" href="#projects">See the projects</a>
+        <a class="btn ghost" href="resume.pdf" target="_blank" rel="noopener">Download résumé</a>
+      </div>
+    </div>
   </div>
 </header>
 
-<main>
-<div class="hero">
+<div class="creds">
   <div class="wrap">
-    <div>
-      <h1>Project &amp; operations professional focused on the financial side of the work: budgets, cost control, forecasts and financial reporting</h1>
-      <p class="next">Starting the <strong>CPA program in 2027</strong>.</p>
-      <p class="intro">MBA from Duke University. I keep the books for two U.S. small businesses, review the monthly financial statements of a family investment group, and manage residential construction project budgets.</p>
-      <div class="actions">
-        <a class="btn solid" href="#projects">See the finance projects</a>
-        <a class="btn line" href="resume.pdf">Download résumé</a>
-      </div>
-    </div>
-
-    <aside class="workpaper" aria-labelledby="wp-title">
-      <h2 id="wp-title">November close: adjusting entries</h2>
-      <p class="sub">Northfield Agri-Systems Inc., a fictional equipment manufacturer</p>
-      <table>
-        <thead><tr><th>Ref</th><th>Entry</th><th class="n">Amount ($)</th></tr></thead>
-        <tbody>
-          <tr><td class="ref">AJE-01</td><td>Sales commission accrual</td><td class="n">67,023.50</td></tr>
-          <tr><td class="ref">AJE-02</td><td>Freight-out accrual</td><td class="n">40,525.00</td></tr>
-          <tr><td class="ref">AJE-03</td><td>Technician wage accrual</td><td class="n">14,582.24</td></tr>
-          <tr><td class="ref">AJE-04</td><td>Installation revenue released</td><td class="n">94,300.00</td></tr>
-          <tr><td class="ref">AJE-05</td><td>Revenue on unbilled shipment</td><td class="n">43,200.00</td></tr>
-          <tr><td class="ref">AJE-06</td><td>Cut-off: invoiced before shipping</td><td class="n">41,800.00</td></tr>
-        </tbody>
-        <tfoot>
-          <tr class="total"><td></td><td>Total debits = total credits</td><td class="n">301,430.74</td></tr>
-          <tr class="diff"><td></td><td>Difference</td><td class="n"><span class="tickcell">0.00
-            <svg class="tick" viewBox="0 0 22 18" role="img" aria-label="Checked"><path d="M2 10 L8 16 L20 2"/></svg></span></td></tr>
-        </tfoot>
-      </table>
-      <p class="src">From my <a href="#close">month-end close project</a>.</p>
-    </aside>
+    <span>Planning to start the <b>CPA</b> program in 2027 (CPA Ontario)</span>
+    <span><b>MBA</b>, Duke University</span>
+    <span><b>PMP</b> certified · <a class="verify" href="https://www.credly.com/badges/5f4b9434-e9f8-405d-a1be-ddb25f5366a8/public_url" target="_blank" rel="noopener">Verify on Credly ↗</a></span>
+    <span>Based in <b>Ontario, Canada</b></span>
   </div>
 </div>
 
-<section class="about" aria-labelledby="about-h">
-  <div class="wrap cols">
-    <h2 id="about-h" style="font-family:var(--serif);font-weight:500;font-size:30px;color:var(--green);line-height:1.2">About</h2>
-    <div>
-      <p>I have run projects and operations in fulfillment centres at Amazon in the U.S. and U.K., at a packaging and printing manufacturer in Brazil, and in residential construction. In each one, I was the person watching the numbers: budgets against actuals, costs, forecasts and the reports that explain them to owners and sponsors.</p>
-      <p>That side of the work keeps growing. Today it includes bookkeeping and month-end close in Wave for two U.S. small businesses and monthly financial reporting for a family investment group. I am starting the CPA program in 2027 to build the formal accounting foundation behind it.</p>
+<section id="tools">
+  <div class="wrap">
+    <div class="sec-kicker">Toolkit</div>
+    <h2>The work and the tools behind it</h2>
+    <div class="tools">
+      <div class="tool"><h3>Month-end close</h3><p>Accruals, journal entries, reconciliations and financial statements, on an accrual basis.</p></div>
+      <div class="tool"><h3>Accounting software</h3><p>Wave for day-to-day bookkeeping: transaction coding, bank reconciliations and the monthly close.</p></div>
+      <div class="tool"><h3>Excel · Power BI</h3><p>XLOOKUP, SUMIFS and PivotTables for workpapers; Power BI and DAX for budget vs. actual reporting.</p></div>
+      <div class="tool ai"><h3>AI-assisted work</h3><p>Claude to explain, check and speed up the build. I decide the scope and validate every figure.</p></div>
     </div>
   </div>
 </section>
 
-<section id="projects" aria-labelledby="proj-h">
+<section id="projects">
   <div class="wrap">
-    <h2 id="proj-h">Finance projects</h2>
-    <p class="lead">Built on fictional companies and synthetic data, in the tools finance teams use every day.</p>
+    <div class="sec-kicker">Featured projects</div>
+    <h2 style="margin-bottom:36px">Closing the month, reporting against budget and controlling cost</h2>
 
-    <article class="project" id="close">
-      <div class="meta">
-        <div>Month-end close</div>
-        <div class="tools">Excel: XLOOKUP, SUMIFS, COUNTIFS</div>
-      </div>
-      <div>
-        <h3>Month-End Close &amp; FP&amp;A Pack</h3>
-        <p class="what">The November close of a manufacturer that ships equipment, pays sales commissions and freight, and installs on site with its own technicians. Each workpaper explains the accounting logic, then books the entry.</p>
-        <div class="figures">
-          <div><b>$122K</b><span>accrued expenses</span></div>
-          <div><b>$94K</b><span>deferred revenue released</span></div>
-          <div><b>$5.9K</b><span>GL-to-shipping gap explained</span></div>
-          <div><b>6</b><span>balanced adjusting entries</span></div>
+    <article class="project">
+      <div class="shot">
+        <div class="workpaper" role="img" aria-label="November adjusting entries: six entries totalling 301,430.74 in debits and credits, difference zero">
+          <div class="wp-title">November close: adjusting entries</div>
+          <div class="wp-sub">Northfield Agri-Systems Inc. (fictional equipment manufacturer)</div>
+          <table>
+            <thead><tr><th>Ref</th><th>Entry</th><th class="n">Amount ($)</th></tr></thead>
+            <tbody>
+              <tr><td class="ref">AJE-01</td><td>Sales commission accrual</td><td class="n">67,023.50</td></tr>
+              <tr><td class="ref">AJE-02</td><td>Freight-out accrual</td><td class="n">40,525.00</td></tr>
+              <tr><td class="ref">AJE-03</td><td>Technician wage accrual</td><td class="n">14,582.24</td></tr>
+              <tr><td class="ref">AJE-04</td><td>Installation revenue released</td><td class="n">94,300.00</td></tr>
+              <tr><td class="ref">AJE-05</td><td>Revenue on unbilled shipment</td><td class="n">43,200.00</td></tr>
+              <tr><td class="ref">AJE-06</td><td>Cut-off: invoiced before shipping</td><td class="n">41,800.00</td></tr>
+            </tbody>
+            <tfoot>
+              <tr class="total"><td></td><td>Total debits = total credits</td><td class="n">301,430.74</td></tr>
+              <tr class="diff"><td></td><td>Difference</td><td class="n">0.00<span class="okmark">Balanced</span></td></tr>
+            </tfoot>
+          </table>
         </div>
-        <ul>
-          <li>Commission, freight-out and technician wage accruals, flagged to reverse on December 1</li>
-          <li>Installation revenue rollforward (ASPE 3400), proved against the trial balance and against open installations</li>
-          <li>Revenue reconciliation of the general ledger to the shipping report: a cut-off error, an unbilled shipment and a credit memo</li>
-          <li>Adjusted trial balance built from the journal with SUMIFS, totalling zero</li>
-        </ul>
-        <div class="plinks">
-          <a href="https://github.com/matheusaribeiro/month-end-close-fpa">Workbook and README on GitHub</a>
+      </div>
+      <div class="body">
+        <div class="tags"><span class="tag">Excel</span><span class="tag">Month-end close</span><span class="tag">Accruals</span><span class="tag">Revenue recognition</span><span class="tag ai">AI-assisted</span></div>
+        <h3>Month-End Close Pack</h3>
+        <div class="stat"><div class="num">$122K</div><div class="txt">of November expenses accrued that were not yet in the books</div></div>
+        <dl class="pa">
+          <dt>Situation</dt><dd>At month-end, a manufacturer's books are incomplete: costs are incurred before invoices arrive, revenue lands in the wrong month and installation revenue sits deferred.</dd>
+          <dt>Approach</dt><dd>Seven Excel workpapers, each with the accounting logic, the procedure performed and the conclusion, rolling up to an adjusted trial balance.</dd>
+          <dt>Results</dt><dd><b>Accruals:</b> commissions ($67.0K), freight-out ($40.5K) and technician wages ($14.6K).<br><b>Revenue:</b> $94.3K of installation revenue released (ASPE 3400), and a $5.9K gap between the GL and the shipping report explained: a cut-off error, an unbilled shipment and a credit memo.</dd>
+        </dl>
+        <div class="links">
+          <a class="main" href="https://github.com/matheusaribeiro/month-end-close-fpa" target="_blank" rel="noopener">View repository</a>
+          <a href="https://github.com/matheusaribeiro/month-end-close-fpa/raw/main/Northfield_MonthEnd_Close_Nov2026.xlsx" download>Download Excel file</a>
+          <a href="https://github.com/matheusaribeiro/month-end-close-fpa/blob/main/Month-End%20Close%20Pack%20-%20Project%20Deck.pdf" target="_blank" rel="noopener">Project deck (PDF)</a>
+          <a href="https://github.com/matheusaribeiro/month-end-close-fpa#how-this-was-built" target="_blank" rel="noopener">How it was built with AI</a>
         </div>
       </div>
     </article>
 
     <article class="project">
-      <div class="meta">
-        <div>Management reporting</div>
-        <div class="tools">Power BI, Excel</div>
+      <div class="shot"><img src="assets/multifamily.jpg" alt="Monthly Management Reporting Pack: Power BI executive summary, actual vs budget" loading="lazy"></div>
+      <div class="body">
+        <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">Budget vs. actual</span><span class="tag ai">AI-assisted</span></div>
+        <h3>Monthly Management Reporting Pack: Multifamily Contractor</h3>
+        <div class="stat"><div class="num">$1.7M</div><div class="txt">net income below budget (31%), split between lower volume and lower margin</div></div>
+        <dl class="pa">
+          <dt>Situation</dt><dd>A renovation contractor keeps missing its budget and needs to know what drives the gap and which projects are eroding margin.</dd>
+          <dt>Approach</dt><dd>15,000 GL lines and the budget from simulated NetSuite exports, modeled in Power BI into a three-page management pack with variance commentary.</dd>
+          <dt>Results</dt><dd><b>Why profit missed:</b> revenue 7.1% below budget and gross margin down from 16.1% to 14.8%; about $0.7M of the gross profit gap is volume and $0.8M is margin.<br><b>Where:</b> Capital Renovation drives most of the shortfall, and 15 of 35 projects sit more than 1 point below target margin.</dd>
+        </dl>
+        <div class="links">
+          <a class="main" href="https://github.com/matheusaribeiro/multifamily-fpa-analytics" target="_blank" rel="noopener">View repository</a>
+          <a href="https://github.com/matheusaribeiro/multifamily-fpa-analytics/blob/main/docs/deck-fpa-management-report.pdf" target="_blank" rel="noopener">Management report (PDF)</a>
+          <a href="https://github.com/matheusaribeiro/multifamily-fpa-analytics#what-i-built-vs-what-ai-supported" target="_blank" rel="noopener">How it was built with AI</a>
+        </div>
       </div>
-      <div>
-        <h3>Multifamily Renovation: Monthly Management Reporting Pack</h3>
-        <p class="what">A monthly reporting pack for a fictional construction and renovation contractor: how the business performed against budget and which projects made money.</p>
-        <ul>
-          <li>Executive summary of the month for owners</li>
-          <li>Profit and loss, budget vs. actual, with the variances that matter</li>
-          <li>Project profitability across the renovation portfolio</li>
-        </ul>
-        <p class="note" style="margin-top:14px">Repository being finalized; available on request.</p>
+    </article>
+
+    <article class="project">
+      <div class="shot"><img src="assets/fleet.jpg" alt="Fleet Management Analytics: Power BI executive overview of operating costs" loading="lazy"></div>
+      <div class="body">
+        <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Cost control</span><span class="tag">Variance analysis</span><span class="tag ai">AI-assisted</span></div>
+        <h3>Fleet Operating Cost Analysis</h3>
+        <div class="stat"><div class="num">BRL 3.3M</div><div class="txt">of fuel spent above each vehicle's expected consumption</div></div>
+        <dl class="pa">
+          <dt>Situation</dt><dd>A delivery company has high operating costs and no view of where the excess comes from.</dd>
+          <dt>Approach</dt><dd>Three raw sources cleaned in Power Query, a star schema and 42 documented DAX measures comparing actual fuel use with each vehicle's expected consumption.</dd>
+          <dt>Results</dt><dd><b>Where the cost is:</b> fuel is 92.6% of operating cost, and the fleet runs 27% below its expected fuel efficiency every month.<br><b>Who drives it:</b> 5 vehicles cause over half of the BRL 3.35M excess, and 8 of 31 vehicles never made a delivery.</dd>
+        </dl>
+        <div class="links">
+          <a class="main" href="https://github.com/matheusaribeiro/fleet-management-analytics" target="_blank" rel="noopener">View repository</a>
+          <a href="https://github.com/matheusaribeiro/fleet-management-analytics/blob/main/Fleet%20Management%20Analytics%20-%20Project%20Deck.pdf" target="_blank" rel="noopener">Project deck (PDF)</a>
+          <a href="https://github.com/matheusaribeiro/fleet-management-analytics#built-with-ai" target="_blank" rel="noopener">How it was built with AI</a>
+        </div>
       </div>
     </article>
   </div>
 </section>
 
-<section aria-labelledby="exp-h">
+<section id="about">
   <div class="wrap">
-    <h2 id="exp-h">Financial work in practice</h2>
-    <p class="lead">Where the financial side of my work happens today, and where it started.</p>
-    <table class="ledger">
-      <thead><tr><th scope="col">Where</th><th scope="col">What I do</th></tr></thead>
-      <tbody>
-        <tr><td class="where"><b>Two U.S. small businesses</b><span>Freelance bookkeeper, 2024 to present</span></td>
-            <td>Keep the books in Wave (cloud accounting software) on an accrual basis: journal entries, transaction coding, bank reconciliations, month-end close, and the income statement, balance sheet and cash flow statement for the owners.</td></tr>
-        <tr><td class="where"><b>Family investment group</b><span>Andrade Ribeiro, 2020 to present</span></td>
-            <td>Review the monthly financial statements prepared by external accountants for holding and real estate entities, explain the purpose of each transaction so it is booked correctly, and produce management reporting packs and investment performance reconciliations.</td></tr>
-        <tr><td class="where"><b>Residential construction</b><span>Andrade Ribeiro, 2020 to present</span></td>
-            <td>Manage project budgets: compare actuals with estimates, explain variances and update forecasts.</td></tr>
-        <tr><td class="where"><b>Packaging manufacturing</b><span>Intergraf and Santa Marta, 2017 to 2020</span></td>
-            <td>Cut quality costs by $500,000 and maintenance costs by 25%, used the company ERP for production planning and inventory, and supported the integration after Santa Marta acquired Intergraf.</td></tr>
-      </tbody>
-    </table>
+    <div class="about">
+      <div>
+        <div class="sec-kicker">Background</div>
+        <h2>Where the financial side of my work comes from</h2>
+        <p>I have run projects and operations in Amazon fulfillment centres in the U.S. and U.K., at a packaging and printing manufacturer in Brazil, and in residential construction. In each one, I was the person watching the numbers: budgets against actuals, costs, forecasts and the reports that explain them to owners and sponsors.</p>
+        <p>That side of the work keeps growing. Today it includes bookkeeping and the monthly close for two U.S. small businesses, and monthly reconciliations and financial reporting for a family investment group. I plan to start the CPA program in 2027 to build the formal accounting foundation behind it.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>Bookkeeping, two U.S. small businesses</b><span class="when">Freelance, 2024 to present</span><span class="what">Wave on an accrual basis: journal entries, monthly bank reconciliations, month-end close and financial statements.</span></div>
+        <div class="fact"><b>Accounting support and reporting, family investment group</b><span class="when">Andrade Ribeiro, 2020 to present</span><span class="what">Monthly bank and investment account reconciliations for every company in the group, documentation of each transaction for the external accountants, review of the monthly close and monthly financial presentations for the owners.</span></div>
+        <div class="fact"><b>Construction budgets</b><span class="when">Andrade Ribeiro, 2020 to present</span><span class="what">Actuals against estimates, variance explanations and updated forecasts.</span></div>
+        <div class="fact"><b>Manufacturing cost results</b><span class="when">Intergraf and Santa Marta, 2017 to 2020</span><span class="what">Quality costs down $500,000 and maintenance costs down 25%; ERP for production planning and inventory.</span></div>
+      </div>
+    </div>
   </div>
 </section>
 
-<section aria-labelledby="cred-h">
+<section id="contact">
   <div class="wrap">
-    <h2 id="cred-h">Education and credentials</h2>
-    <ul class="creds">
-      <li><b>CPA Ontario</b><span>Starting the CPA program in 2027; academic credential evaluation (WES) in progress</span></li>
-      <li><b>MBA</b><span>Duke University, United States, 2015</span></li>
-      <li><b>Graduate Certificate, Business Analysis</b><span>Fanshawe College, Ontario, 2023</span></li>
-      <li><b>Bachelor of Business Administration</b><span>Unipe University, Brazil, 2007</span></li>
-      <li><b>PMP</b><span>Project Management Institute, 2020</span></li>
-    </ul>
+    <div class="sec-kicker" style="color:var(--light)">Contact</div>
+    <h2>Let's talk about the numbers</h2>
+    <p>Based in Ontario, Canada.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:ribeiroamatheus@gmail.com">Email me</a>
+      <a class="btn ghost" href="resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+      <a class="btn ghost" href="https://github.com/matheusaribeiro" target="_blank" rel="noopener">GitHub</a>
+    </div>
   </div>
 </section>
-</main>
 
-<footer>
-  <div class="wrap">
-    <span>Matheus Andrade Ribeiro, London, Ontario</span>
-    <a href="mailto:ribeiroamatheus@gmail.com">ribeiroamatheus@gmail.com</a>
-  </div>
-</footer>
+<footer>Matheus Andrade Ribeiro · Finance Portfolio · Projects built on simulated company data</footer>
+
 </body>
 </html>
